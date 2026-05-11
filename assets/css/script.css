@@ -1,0 +1,108 @@
+@import url('https://googleapis.com');
+
+:root {
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    padding: 0 5% 0 10%;
+}
+
+header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 20%;
+    font-size: 0.3rem;
+}
+
+.left-nav {
+    width: 60%;
+    display: flex;
+    gap: 8%;
+}
+
+.right-nav {
+    width: 20%;
+}
+
+header nav p {
+    font-family: var(--body-font);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #4a4a4a;
+    cursor: pointer;
+}
+
+header nav p:hover {
+    transition: 1s;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+}
+
+h1, .logo {
+    font-family: var(--heading-font);
+    font-size: 4rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+section {
+    display: flex;
+    height: 100%;
+    padding-top: 20px;
+}
+
+.description {
+    width: 40%;
+}
+
+.product-image {
+    width: 50%;
+    text-align: center;
+    box-sizing: border-box;
+}
+.product-image img {
+    border-radius: 35px;
+    width: 450px;
+    height: 450px;
+    box-sizing: border-box;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.thumbnails {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 10px;
+    width: 10%;
+}
+
+.thumbnails img {
+    width: 100px;
+    height: 100px;
+    border: 1px solid peachpuff;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.thumbnails img:hover {
+    border: 1px solid darkolivegreen;
+    padding: 1px;
+    cursor: pointer;
+}
